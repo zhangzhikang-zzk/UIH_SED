@@ -1,0 +1,188 @@
+# 平台和产品配置主文件
+platforms:
+  Bay:
+    description: "Bay config"
+    products:
+      U22: { extends: "default_config" }
+      U26: { extends: "default_config" }
+      U53: { extends: "default_config" }
+      U64: { extends: "default_config" }
+      U80: { extends: "default_config" }
+      U85: { extends: "default_config" }
+      U86: { extends: "default_config" }
+      UDS: { extends: "default_config" }
+      UHD: { extends: "default_config" }
+      PCCT: { extends: "default_config" }
+
+  Tabletop:
+    description: "Tabletop config"
+    products:
+      U22: { extends: "default_config" }
+      U26: { extends: "default_config" }
+      U53: { extends: "default_config" }
+      U64: { extends: "default_config" }
+      U80: { extends: "default_config" }
+      U85: { extends: "default_config" }
+      U86: { extends: "default_config" }
+      UDS: { extends: "default_config" }
+      UHD: { extends: "default_config" }
+      PCCT: { extends: "default_config" }
+
+  TTtest:
+    description: "TTtest config"
+    products:
+      U22: { extends: "default_config" }
+      U26: { extends: "default_config" }
+      U53: { extends: "default_config" }
+      U64: { extends: "default_config" }
+      U80: { extends: "default_config" }
+      U85: { extends: "default_config" }
+      U86: { extends: "default_config" }
+      UDS: { extends: "default_config" }
+      UHD: { extends: "default_config" }
+      PCCT: { extends: "default_config" }
+
+  OpenSim:
+    description: "CSimulator config"
+    products:
+      U22: { extends: "simulator_u22" }
+      U26: { extends: "simulator_u26" }
+      U53: { extends: "simulator_u53" }
+      U64: { extends: "simulator_u64" }
+      U66A: { extends: "default_config" }
+      U66B: { extends: "default_config" }
+      U80: { extends: "simulator_u80" }
+      U85: { extends: "simulator_u85" }
+      U86: { extends: "simulator_u86" }
+      U88A: { extends: "default_config" }
+      U88B: { extends: "default_config" }
+      UDS: { extends: "simulator_uds" }
+      UHD: { extends: "simulator_uhd" }
+      UPC4: { extends: "simulator_pcct" }
+    OneKeyConfigSwitch:
+      OpenSim01: true
+      OpenSim02: true
+      OpenSim03: true
+      OpenSim04: true
+      OpenSim05: true
+      OpenSim06: true
+      OpenSim07: true
+      OpenSim08: true
+      OpenSim09: true
+      OpenSim10: true
+      OpenSim11: true
+      OpenSim12: false
+      OpenSim13: true
+
+
+# 配置模板定义
+templates:
+  default_config:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_u22:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_u26:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_u53:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_u64:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_u80:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_u85:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_u86:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_uds:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_uhd:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:
+
+  simulator_pcct:
+    gpc_manager:
+    rdm_manager:
+      rdm_manager_supply_data_mode: 1
+      rdm_manager_enable_schedule: "new"
+      rdm_manager_simulation_data_generation_level: 2
+    recon_manager:
+    system_manager:
+    data_manager:

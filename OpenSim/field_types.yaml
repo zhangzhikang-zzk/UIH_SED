@@ -1,0 +1,23 @@
+# 字段类型定义，定义每个字段可能的值类型
+field_definitions:
+  rdm_manager_supply_data_mode:
+    type: integer
+    description: "RDM模拟供数模式"
+    possible_values:
+      - 0   # 使用本地文件数据
+      - 1   # 使用正投生成的数据
+
+  rdm_manager_enable_schedule:
+    type: string
+    description: "RDM调度方式"
+    possible_values:
+      - "old"  # 使用旧调度方式
+      - "new"  # 使用新调度方式
+
+  rdm_manager_simulation_data_generation_level:
+    type: integer
+    description: "RDM模拟数据生成方式"
+    possible_values:
+      - 0  # 正投产生数据
+      - 1  # 拿已经有的正投数据去模拟
+      - 2  # 随机数据，黑图
