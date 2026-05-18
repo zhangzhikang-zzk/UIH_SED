@@ -1,0 +1,54 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+namespace Test_isWindowsSystem
+{
+
+    class Program
+    {
+
+
+        static void Main(string[] args)
+        {
+            bool isWindows = IsWindowsSystem("10.8.109.45");
+            Console.WriteLine(isWindows);
+
+
+            // 等待用户按任意键后退出
+            Console.WriteLine("Press any key to exit...");
+            Console.ReadKey();   // 或者 Console.ReadLine()
+        }
+
+
+        private static bool IsWindowsSystem(string ipAddress)
+        {
+            try
+            {
+                var ping = new System.Net.NetworkInformation.Ping();
+                var reply = ping.Send(ipAddress);
+                Console.WriteLine(string.Format("IsWindowsSystem: ping {0} status={1}", ipAddress, reply.Status));
+                if (reply.Status == System.Net.NetworkInformation.IPStatus.Success)
+                {
+                    var hostEntry = System.Net.Dns.GetHostEntry(ipAddress);
+                    Console.WriteLine(string.Format("IsWindowsSystem: hostName={0}", hostEntry.HostName));
+                    if (hostEntry.HostName.EndsWith(".local"))
+                    {
+                        Console.WriteLine(string.Format("IsWindowsSystem: {0} is not Windows (hostName ends with .local)", ipAddress));
+                        return false;
+                    }
+                    Console.WriteLine(string.Format("IsWindowsSystem: {0} is Windows", ipAddress));
+                    return true;
+                }
+                Console.WriteLine(string.Format("IsWindowsSystem: {0} ping failed, treat as non-Windows", ipAddress));
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine(string.Format("IsWindowsSystem: exception when checking {0}: {1}", ipAddress, ex.Message));
+                return false;
+            }
+            return false;
+        }
+    }
+}
